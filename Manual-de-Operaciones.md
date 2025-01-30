@@ -11,7 +11,7 @@ Consola de dominios
 ## El dominio kbee 
 En todo servidor kbee existe un dominio especial llamado “kbee” que en vez de servir para la gestión de contenidos digitales como los demás contiene todos los dominios del servidor y sirve para administrarlos. Además, en el dominio kbee se puede monitorear el estado de los subsistemas y APIs, y realizar tareas de mantenimiento y recuperación ante problemas de infraestructura. 
 
-El dominio kbee se llama kbee Factory; el usuario root@kbee es el administrador de la kbee Factory, y también pueden existir otros usuarios con menos permisos.
+El dominio kbee se llama **kbee Factory**; el usuario **root@kbee** es el administrador de la kbee Factory, y también pueden existir otros usuarios con menos permisos.
 
 ## Arquitectura de software de kbee
 
