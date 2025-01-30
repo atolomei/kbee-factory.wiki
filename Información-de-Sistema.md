@@ -1,0 +1,2 @@
+Secciones que muestran indicadores de configuración y monitoreo de los componentes de la aplicación web kbee: 
+Hardware y Sistema Operativo, actividad recibida y respondida a través del API, configuración JVM de la web app kbee, parámetros de Java, configuración de los niveles de log del servidor (kbee.log y otros archivos en el directorio de ./logs),  versión de la aplicación y estado de los threads de la JVM.
