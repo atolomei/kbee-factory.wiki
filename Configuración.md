@@ -11,17 +11,13 @@ jdbc.password=novamens
 liquibase.username=kbfree_admin
 liquibase.password=novamens
 
-
 # SOLR Server
 solr.mode=standalone
 solr.url=http://localhost:8983/solr
 solr.content-core=prd01-content
 solr.file-core=prd01-file
 
-
-# --------------------------------------
 # Object Storage
-#
 kbfs.storage.default=odilon
 
 # Object Storage. Odilon
@@ -31,13 +27,12 @@ odilon.shard1.accesskey=odilon
 odilon.shard1.secretkey=odilon
 odilon.shard1.fsid= OD01
 
-
 # Object Storage. Minio
 kbfs2.enabled=yes
 kbfs2.shard1.endpoint=http://localhost:9000
 kbfs2.shard1.accesskey=AHAF865F4S0C9A95HD45
 kbfs2.shard1.secretkey=s59f4D6s87FSvs654SDF4N+S9s5f4fdanpalj96sf
-kbfs2.shard1.fsid=prd
+kbfs2.shard1.fsid=min1
 
 # Object Storage. Amazon S3
 amazonS3.enabled=yes
@@ -60,5 +55,4 @@ vault.url=http://127.0.0.1:8200
 vault.roleId=84b3057f-8809-xxxxx
 vault.secretId= 26fe8895-xxxxx
 ```
-
 
