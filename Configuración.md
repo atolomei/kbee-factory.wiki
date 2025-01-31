@@ -42,7 +42,6 @@ amazonS3.accesskey=xxxxxxxx
 amazonS3.secretkey=xxxxxxx
 
 # Email
-#
 email.server=localhost
 email.port=25
 email.username=postfix
@@ -50,7 +49,6 @@ email.password=postfixtexyc0w#
 email.auth=false
 
 # Vault
-#
 vault.url=http://127.0.0.1:8200
 vault.roleId=84b3057f-8809-xxxxx
 vault.secretId= 26fe8895-xxxxx
