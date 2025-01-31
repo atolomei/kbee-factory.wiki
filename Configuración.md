@@ -2,11 +2,10 @@ La configuración del servidor kbee se realiza en el archivo ./config/kbee.prope
 
 Los parámetros son:
 
-
+```java
 # ------------------------------------------
-#
 # Database
-#
+
 jdbc.url=jdbc:postgresql://localhost/kbfree
 jdbc.driverClassName=org.postgresql.Driver
 jdbc.username=kbfree_app
@@ -15,8 +14,8 @@ liquibase.username=kbfree_admin
 liquibase.password=novamens
 
 
-# --------------------------------------
-#
+; --------------------------------------
+;
 # SOLR Server
 #
 solr.mode=standalone
@@ -87,5 +86,6 @@ vault.url=http://127.0.0.1:8200
 vault.roleId=84b3057f-8809-d663-659b-4c46fb9728ad
 vault.secretId= 26fe8895-78c9-1aaf-d37b-7ecf50fb95e4
 
+```
 
 
