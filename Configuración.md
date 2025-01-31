@@ -1,4 +1,4 @@
-La configuración del servidor kbee se realiza en el archivo ./config/kbee.properties
+La configuración del servidor kbee se realiza en el archivo **./config/kbee.properties**
 
 Los parámetros son:
 
